@@ -1,0 +1,14 @@
+# ----------------------------------------------------------------------------
+# RAS 2026 Railroad Blocking Solver - dependencies
+#
+# Python 3.10+ recommended (the codebase uses PEP 604 / 585 style annotations
+# together with `from __future__ import annotations`).
+# ----------------------------------------------------------------------------
+
+# Numerical / data handling
+numpy>=1.24
+pandas>=2.0
+scipy>=1.11          # sparse matrices + csgraph.dijkstra for network routing
+
+# MILP solver
+gurobipy>=11.0       # requires a Gurobi licence (free academic licence available)

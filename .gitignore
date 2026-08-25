@@ -1,0 +1,36 @@
+# Competition data — not redistributed
+ras_release_v2.1/
+datasets/
+scoring/
+*.csv
+submission.csv
+
+# Solver outputs & run artifacts
+outputs/
+outputs_v2/
+logs/
+logs_v2/
+*.log
+solution_result_*.json
+
+# Gurobi
+*.lp
+*.mps
+*.sol
+gurobi.log
+gurobi.lic
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.env
+*.egg-info/
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
